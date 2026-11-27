@@ -92,7 +92,7 @@ If you find our work useful in your research, please consider citing our paper a
 
 
 ```bibtex
-@INPROCEEDINGS{11777371,
+@INPROCEEDINGS{tanvir2026_sureflow,
   author={Islam, Md Tanvir and Peddapalli, Sai Navaneet and Lee, Sangmoon and Ahn, Sangtae},
   booktitle={2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}, 
   title={SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation}, 
@@ -101,7 +101,7 @@ If you find our work useful in your research, please consider citing our paper a
   doi={10.1109/IROS61738.2026.11777371}}
 
 
-@article{islam2026sureflow,
+@article{tanvir2026_sureflow,
   title={SUREFlow: State-space Uncertainty-aware REsidual Flow Matching for Robust Robot Manipulation},
   author={Islam, Md Tanvir and Peddapalli, Sai Navaneet and Lee, Sangmoon and Ahn, Sangtae},
   journal={arXiv preprint arXiv:2607.10504},
